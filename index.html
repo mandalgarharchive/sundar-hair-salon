@@ -144,8 +144,8 @@
     const verifyAdminStep1 = (identifier, password) => {
       const normId = String(identifier || '').trim().toLowerCase();
       const normPhone = cleanPhone(identifier);
-      const validId = normId === 'ashish.ashish331@gmail.com' || normPhone === '8824445666';
-      return validId && password === 'Ashish@1489';
+      const validId = normId === 'naresh' || normPhone === '8824445666';
+      return validId && password === 'naresh';
     };
     const verifyAdminStep2 = (pin) => String(pin || '').trim() === '8456';
 
